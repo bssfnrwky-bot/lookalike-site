@@ -1,0 +1,13 @@
+{
+  "name": "lookalike-site",
+  "version": "7.0.0",
+  "description": "Discover Your Lookalike web app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "sqlite3": "^5.1.7"
+  }
+}
